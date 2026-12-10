@@ -1,0 +1,4 @@
+hexo clean
+hexo generate
+# 缩写为 hexo g
+hexo deploy

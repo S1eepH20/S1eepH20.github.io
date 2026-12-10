@@ -2,13 +2,15 @@
 ## Docs: https://hexo.io/docs/configuration.html
 ## Source: https://github.com/hexojs/hexo/
 
+
+
 # Site
 title: 水的站哒
-subtitle: 's1eeph20desu'
+subtitle: 's1eepH20desu'
 description: '以咱数学错题为中心的博客(应该吧,,,)'
 keywords:
-author: S1eeph20
-language: cn
+author: S1eepH20
+language: zh-CN
 timezone: ''
 
 # URL
